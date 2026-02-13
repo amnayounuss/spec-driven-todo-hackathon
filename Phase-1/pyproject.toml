@@ -1,0 +1,7 @@
+[project]
+name = "spec-driven-todo-hackathon"
+version = "0.1.0"
+description = "Phase 1: In-memory Todo CLI"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
